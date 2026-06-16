@@ -19,7 +19,7 @@ pip install synapse-threepid-search
 Or install directly from GitHub:
 
 ```bash
-pip install git+https://github.com/your-org/synapse-threepid-search.git
+pip install git+https://github.com/RemiJerry/synapse-threepid-search.git
 ```
 
 ## Configuration
